@@ -179,20 +179,27 @@
     <p>Si te encuentras en el Espacio Económico Europeo o en el Reino Unido, aplica además la siguiente
     información conforme al Reglamento General de Protección de Datos (Reglamento (UE) 2016/679, "RGPD").</p>
 
-    <p><strong>9.1 Nuestro papel — por qué no actuamos como responsable ni encargado del tratamiento de tus
-    datos.</strong> MyPeke no tiene ningún servidor, y cada operación que realiza la app — registrar,
-    almacenar, consultar — ocurre exclusivamente en tu propio dispositivo, escribiendo en una base de datos
-    de CloudKit limitada a tu propia cuenta de iCloud personal. Nunca recibimos una copia, una transmisión
-    ni ningún acceso a esos datos — algo que refuerza el cifrado a nivel de campo descrito en la Sección 3.
-    Como nunca realizamos ninguna operación de tratamiento sobre tus datos personales (ninguna recogida,
-    almacenamiento, consulta o comunicación por nuestra parte, según la definición del art. 4(2) del RGPD),
-    no actuamos como "responsable" ni "encargado" del tratamiento de los datos de tu familia en el sentido
-    del art. 4(7)/4(8) del RGPD. Esta es nuestra comprensión honesta y de buena fe de una arquitectura
-    genuinamente novedosa (una app que funciona en el dispositivo, respaldada solo por el propio contenedor
-    de nube privado del usuario); no tenemos constancia de un pronunciamiento de una autoridad de protección
-    de datos sobre este supuesto exacto, así que lo describimos como nuestra posición razonada, no como una
-    garantía absoluta, y seguimos siendo totalmente transparentes a continuación sobre lo que esto implica
-    — y lo que no implica — para tus derechos.</p>
+    <p><strong>9.1 Nuestro papel como responsable del tratamiento — y por qué nuestra relación con tus datos
+    sigue siendo inusualmente limitada.</strong> Nos consideramos responsables del tratamiento de MyPeke, por
+    precaución y transparencia: el Considerando 18 del RGPD deja claro que, aunque la actividad propia del
+    usuario final (un padre o madre llevando el registro de su propia familia) quede fuera del ámbito del
+    RGPD por ser una "actividad exclusivamente personal o doméstica", esa exención nunca se extiende a
+    "los responsables o encargados del tratamiento que faciliten los medios de tratamiento de datos
+    personales para dichas actividades personales o domésticas" — es decir, nosotros, como desarrolladores
+    de la app, ya que decidimos qué datos registra la app y con qué finalidad. No nos apoyamos en ningún
+    argumento de que estructurar o almacenar tus datos por medio de tu propia cuenta de iCloud quede fuera
+    del RGPD solo por ese hecho.</p>
+    <p>Lo que sí es genuinamente inusual aquí es <em>lo limitado de nuestro acceso</em>, no si el RGPD nos
+    aplica. MyPeke no tiene ningún servidor: cada operación de registrar/almacenar/consultar ocurre en tu
+    propio dispositivo, escribiendo en una base de datos de CloudKit limitada a tu propia cuenta de iCloud
+    personal, con los campos sensibles cifrados individualmente (Sección 3). No tenemos ninguna capacidad
+    técnica de ver, consultar, exportar o agregar tus datos, ni los tuyos ni los de nadie más. En la práctica,
+    esto significa que cumplimos con nuestras obligaciones como responsables de un modo inusual: en lugar de
+    tramitar solicitudes de acceso/rectificación/supresión contra una base de datos central que controlemos
+    (no existe tal cosa), la propia app te da control completo, inmediato y de autoservicio sobre todos tus
+    datos en todo momento, como se describe en la Sección 9.5 más abajo — y la infraestructura de
+    iCloud/CloudKit de Apple, regida por los propios compromisos de Apple, es el servicio técnico que
+    realmente los almacena.</p>
 
     <p><strong>9.2 El papel de Apple.</strong> Apple opera la infraestructura de iCloud/CloudKit que almacena
     tus datos. Apple puede procesar y almacenar datos en servidores ubicados fuera del Espacio Económico
@@ -205,11 +212,14 @@
     transferencias internacionales.</p>
 
     <p><strong>9.3 Datos de categoría especial (relacionados con la salud).</strong> Parte de lo que
-    registras — medidas de crecimiento, vacunas, medicación, síntomas — puede constituir "datos relativos a
-    la salud" conforme al art. 9 / art. 4(15) del RGPD. Queremos ser transparentes sobre esto en vez de
-    pasarlo por alto: estos datos los introduces tú voluntariamente, para el registro de tu propia familia,
-    y — como se explica arriba — nunca son accesibles para nosotros de ninguna forma, cifrados a nivel de
-    campo dentro de tu propia cuenta de iCloud.</p>
+    registras — medidas de crecimiento, vacunas, medicación, síntomas — constituye "datos relativos a la
+    salud" conforme al art. 9 / art. 4(15) del RGPD. Nuestra base legal para este tratamiento es tu
+    <strong>consentimiento explícito</strong> (art. 9(2)(a)): las secciones de Crecimiento, Vacunas y
+    Medicación/Síntomas de la app son opcionales, están claramente identificadas, y solo registran datos
+    cuando tú decides abrirlas e introducir algo — usar las funciones básicas del diario (comida, sueño,
+    pañales) no requiere esto. Puedes dejar de usar estas funciones concretas en cualquier momento, y borrar
+    lo que ya hayas introducido (Sección 9.5). En cualquier caso, estos datos están cifrados a nivel de campo
+    y nunca son accesibles para nosotros de ninguna forma, dentro de tu propia cuenta de iCloud.</p>
 
     <p><strong>9.4 Menores y el artículo 8 del RGPD.</strong> MyPeke se ofrece, se descarga y la opera un
     padre, madre o tutor adulto — nunca directamente a un niño/a como usuario de la app. Como el artículo 8
@@ -250,10 +260,11 @@
     <a href="https://edpb.europa.eu/about-edpb/about-edpb/members_en">edpb.europa.eu</a>.</p>
 
     <p><strong>9.7 Delegado de Protección de Datos.</strong> No es legalmente necesario un Delegado de
-    Protección de Datos para esta app conforme al art. 37 del RGPD (no somos una autoridad pública, no
-    realizamos observación sistemática a gran escala, ni tratamiento a gran escala de datos de categoría
-    especial por nuestra parte, ya que nunca son accesibles para nosotros). Para cualquier pregunta sobre
-    privacidad, escribe directamente a <strong>bblairet@me.com</strong>.</p>
+    Protección de Datos para esta app conforme al art. 37 del RGPD: no somos una autoridad pública, no
+    realizamos observación sistemática a gran escala, y no tenemos ninguna capacidad técnica de agregar ni
+    tratar a gran escala datos de categoría especial entre usuarios, ya que los datos de cada usuario están
+    aislados dentro de su propia cuenta de iCloud sin ninguna visibilidad por nuestra parte. Para cualquier
+    pregunta sobre privacidad, escribe directamente a <strong>bblairet@me.com</strong>.</p>
 
     <h2>10. Cambios en esta política</h2>
     <p>Si esta política cambia de forma significativa, actualizaremos la fecha en la parte superior de

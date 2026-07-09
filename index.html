@@ -177,18 +177,23 @@
     <p>If you're located in the European Economic Area or the UK, the following additional information
     applies to you under the General Data Protection Regulation (Regulation (EU) 2016/679, "GDPR").</p>
 
-    <p><strong>9.1 Our role — why we are not acting as a data controller or processor for your data.</strong>
-    MyPeke has no server, and every operation the app performs — recording, storing, retrieving — happens
-    exclusively on your own device, writing to a CloudKit database scoped to your own personal iCloud
-    account. We never receive a copy, a transmission, or any access to that data — a fact reinforced by the
-    field-level encryption described in Section 3. Because we never perform any processing operation on
-    your personal data (no collection, storage, retrieval, or disclosure by us, as defined in GDPR Art.
-    4(2)), we do not act as a "controller" or "processor" of your family's data within the meaning of GDPR
-    Art. 4(7)/4(8). This is our honest, good-faith understanding of a genuinely novel architecture (an
-    on-device app backed only by the user's own private cloud container); we are not aware of a GDPR
-    authority opinion addressing this exact fact pattern, so we describe it as our reasoned position, not an
-    absolute guarantee, and we remain fully transparent below about what this does — and doesn't — mean for
-    your rights.</p>
+    <p><strong>9.1 Our role as data controller — and why our relationship to your data is still unusually
+    limited.</strong> We treat ourselves as the data controller for MyPeke, out of caution and transparency:
+    GDPR Recital 18 makes clear that even where an end user's own activity (a parent keeping their own
+    family's records) falls outside GDPR's scope as a "purely personal or household activity," that
+    exemption never extends to "controllers or processors which provide the means for processing personal
+    data for such personal or household activities" — that's us, as the app's developer, since we decide
+    what data the app records and why. We are not relying on any argument that storing or structuring your
+    data on our behalf falls outside GDPR merely because it happens through your own iCloud account.</p>
+    <p>What is genuinely unusual here is <em>how little access we have</em>, not whether GDPR applies to us.
+    MyPeke has no server: every recording/storing/retrieving operation happens on your own device, writing
+    to a CloudKit database scoped to your own personal iCloud account, with sensitive fields individually
+    encrypted (Section 3). We have no technical ability to view, query, export, or aggregate your data,
+    across your account or anyone else's. In practice, this means we fulfil our controller obligations in an
+    unusual way: instead of processing access/rectification/erasure requests against a central database we
+    control (none exists), the app itself gives you complete, immediate, self-service control over all of
+    your own data at all times, as described in Section 9.5 below — and Apple's iCloud/CloudKit
+    infrastructure, governed by Apple's own commitments, is the technical service that actually stores it.</p>
 
     <p><strong>9.2 Apple's role.</strong> Apple operates the iCloud/CloudKit infrastructure that stores your
     data. Apple may process and store data on servers located outside the European Economic Area, including
@@ -200,10 +205,13 @@
     how Apple safeguards international transfers.</p>
 
     <p><strong>9.3 Special category (health-related) data.</strong> Some of what you record — growth
-    measurements, vaccines, medication, symptoms — may constitute "data concerning health" under GDPR Art. 9
-    / Art. 4(15). We want to be transparent about this rather than gloss over it: this data is entered
-    voluntarily by you, for your own family's record-keeping, and — as explained above — is never accessible
-    to us in any form, encrypted at the field level within your own iCloud account.</p>
+    measurements, vaccines, medication, symptoms — constitutes "data concerning health" under GDPR Art. 9 /
+    Art. 4(15). Our legal basis for this processing is your <strong>explicit consent</strong> (Art. 9(2)(a)):
+    the Growth, Vaccines, and Medication/Symptom sections of the app are optional, clearly labeled, and only
+    record data when you affirmatively choose to open them and enter something — using the app's core diary
+    features (feeding, sleep, diapers) does not require this. You can decline to use these specific features
+    at any time, and can delete anything already entered (Section 9.5). This data is, in any case, encrypted
+    at the field level and never accessible to us in any form, within your own iCloud account.</p>
 
     <p><strong>9.4 Children and Article 8 GDPR.</strong> MyPeke is offered to, downloaded by, and operated by
     an adult parent or guardian — never directly to a child as the app's user. Because Article 8 GDPR
@@ -241,9 +249,10 @@
     via the European Data Protection Board: <a href="https://edpb.europa.eu/about-edpb/about-edpb/members_en">edpb.europa.eu</a>.</p>
 
     <p><strong>9.7 Data Protection Officer.</strong> A Data Protection Officer is not legally required for
-    this app under GDPR Art. 37 (no public-authority status, no systematic large-scale monitoring, and no
-    large-scale processing of special category data by us, since none of it is ever accessible to us). For
-    any privacy question, contact <strong>bblairet@me.com</strong> directly.</p>
+    this app under GDPR Art. 37: we are not a public authority, we do not carry out systematic large-scale
+    monitoring, and we have no technical ability to aggregate or process special category data at scale
+    across users, since each user's data is siloed within their own iCloud account with no visibility on our
+    part. For any privacy question, contact <strong>bblairet@me.com</strong> directly.</p>
 
     <h2>10. Changes to this policy</h2>
     <p>If this policy changes significantly, we will update the date at the top of this document. We
