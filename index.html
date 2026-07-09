@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidad de MyPeke</title>
+<style>
+  :root {
+    --ink: #3B322C;
+    --secondary: #6B6055;
+    --pea: #7BA05B;
+    --paper: #FBF6EC;
+    --card: #FFFFFF;
+    --rule: #DDD5C7;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+  }
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 48px 24px 80px;
+  }
+  .emoji { font-size: 40px; margin-bottom: 4px; }
+  h1 {
+    font-size: 28px;
+    font-weight: 700;
+    margin: 8px 0 4px;
+  }
+  .subtitle {
+    color: var(--secondary);
+    font-size: 14px;
+    margin: 0 0 24px;
+  }
+  hr {
+    border: none;
+    border-top: 1px solid var(--rule);
+    margin: 24px 0;
+  }
+  h2 {
+    font-size: 17px;
+    font-weight: 700;
+    margin: 32px 0 10px;
+  }
+  p { margin: 0 0 12px; font-size: 15.5px; }
+  ul { margin: 0 0 12px; padding-left: 20px; }
+  li { margin-bottom: 6px; font-size: 15.5px; }
+  .note {
+    color: var(--secondary);
+    font-size: 13.5px;
+    border-left: 3px solid var(--pea);
+    padding-left: 12px;
+    margin: 12px 0;
+  }
+  .card {
+    background: var(--card);
+    border-radius: 16px;
+    padding: 28px 28px 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+  }
+  footer {
+    text-align: center;
+    color: var(--secondary);
+    font-size: 13px;
+    margin-top: 32px;
+  }
+  a { color: var(--pea); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="card">
+    <div class="emoji">🍼</div>
+    <h1>Política de Privacidad de MyPeke</h1>
+    <p class="subtitle">Última actualización: 8 de julio de 2026 · Versión 1.0</p>
+    <hr>
+
+    <p>MyPeke es una app para llevar el registro diario de un bebé — alimentación, sueño, pañales,
+    crecimiento, hitos del desarrollo, dientes, vacunas y recordatorios — pensada para compartirse
+    entre los dos progenitores. Esta política explica, con el máximo detalle posible, qué información
+    se recoge, cómo se guarda, quién puede acceder a ella y qué control tienes sobre ella. No hay
+    letra pequeña: si algo no está aquí, no lo hacemos.</p>
+
+    <h2>1. Quién es responsable de esta app</h2>
+    <p>MyPeke está desarrollada por Bernardo Bohorquez Lairet, como desarrollador individual
+    (no una empresa). Para cualquier pregunta sobre privacidad o tus datos, puedes escribir a
+    <strong>bblairet@me.com</strong>.</p>
+
+    <h2>2. Qué información recoge la app</h2>
+    <p>Toda la información que registras en MyPeke queda asociada al perfil del niño/a que creas en la app.
+    En detalle:</p>
+    <ul>
+      <li><strong>Datos del niño/a:</strong> nombre, fecha de nacimiento, sexo.</li>
+      <li><strong>Registro diario:</strong> tipo de evento (biberón, pecho, pañal, sueño, temperatura, medicación,
+      peso, talla, perímetro cefálico...), cantidad, fecha y hora, y cualquier nota de texto que escribas.</li>
+      <li><strong>Alimentación:</strong> qué alimentos ha probado, si le gustaron, si tuvo alguna reacción, y notas.</li>
+      <li><strong>Hitos del desarrollo, dientes y vacunas:</strong> qué se ha alcanzado/puesto y en qué fecha.</li>
+      <li><strong>Recordatorios que añades a mano:</strong> título, fecha y nota (ej. "Vacuna de los 6 meses").</li>
+      <li><strong>Ajustes de la app:</strong> qué niño tienes seleccionado como activo, y la configuración de los
+      avisos automáticos (qué tipos tienes activados y cada cuánto).</li>
+    </ul>
+    <p>No recogemos datos de contacto (no hace falta crear una cuenta ni dar tu email, nombre o teléfono
+    para usar la app), no usamos identificadores de publicidad, no incluimos ningún SDK de analítica
+    ni de publicidad de terceros, y no seguimos tu actividad entre apps.</p>
+
+    <h2>3. Dónde vive esta información y cómo se protege</h2>
+    <p>MyPeke no tiene ningún servidor propio. Todos los datos se guardan mediante <strong>CloudKit</strong>, la
+    infraestructura de iCloud de Apple, dentro de <strong>tu propia cuenta de iCloud</strong> — igual que tus
+    fotos o tus notas. Nosotros, como desarrolladores, no tenemos una copia separada de tus datos en
+    ningún servidor nuestro, porque no existe tal servidor.</p>
+    <p>Además, los campos con información sensible del niño/a — nombre, fecha de nacimiento, sexo,
+    cantidades, notas y fechas de cada evento — están <strong>cifrados individualmente</strong> ("cifrado a
+    nivel de campo" de CloudKit) con una clave ligada a tu propio dispositivo/cuenta de iCloud. Esto
+    significa que ni Apple ni nosotros podemos leer el contenido real de esos campos, ni siquiera
+    usando las herramientas de administración internas de CloudKit.</p>
+    <p class="note">Nota técnica, por transparencia total: como en cualquier app que usa una base de datos en la
+    nube, el desarrollador tiene, a nivel de infraestructura, acceso administrativo al panel de
+    CloudKit (CloudKit Dashboard) de Apple para depuración. Los campos marcados como cifrados (ver
+    arriba) no se pueden leer ni siquiera desde ahí — pero identificadores técnicos no sensibles
+    (como el ID interno de un registro, o el tipo de evento sin su contenido) sí son técnicamente
+    visibles a nivel de administración, igual que en cualquier backend en la nube. No los miramos ni
+    los usamos para nada — lo mencionamos porque preferimos ser explícitos incluso sobre lo que es
+    técnicamente posible, no solo sobre lo que hacemos activamente.</p>
+
+    <h2>4. Con quién se comparte tu información</h2>
+    <p>Por defecto, con nadie. Los datos de un niño/a viven únicamente en tu base de datos privada de
+    iCloud. Solo se comparten con otra persona si tú, explícitamente, usas la función "Compartir" de
+    la app para invitar a alguien (normalmente el otro progenitor) — en ese caso, esa persona concreta
+    podrá ver y editar los datos de ese niño/a desde su propia cuenta de iCloud, y solo ella. Puedes
+    revocar ese acceso en cualquier momento.</p>
+    <p>No vendemos, alquilamos ni compartimos tu información con anunciantes, redes sociales ni ningún
+    otro tercero. No existe ningún flujo de datos hacia fuera de Apple/iCloud.</p>
+
+    <h2>5. Permisos opcionales de tu iPhone</h2>
+    <p>MyPeke puede pedirte permiso para lo siguiente — siempre opcional, y explicado en el momento en
+    que lo pides:</p>
+    <ul>
+      <li><strong>Notificaciones:</strong> para avisarte (ej. "¿toca la próxima toma?"). Se procesan y programan
+      enteramente en tu propio dispositivo — no pasan por ningún servidor.</li>
+      <li><strong>Recordatorios (Reminders.app):</strong> si activas la sincronización en Configuración, copiamos tus
+      recordatorios manuales a una lista "MyPeke" dentro de tu app Recordatorios de Apple. Sigue
+      siendo tu iCloud, no algo que nosotros veamos.</li>
+      <li><strong>Siri:</strong> las frases de voz para registrar tomas/pañales se procesan mediante Siri directamente
+      en tu dispositivo/cuenta de Apple, sin pasar por ningún servidor nuestro.</li>
+    </ul>
+
+    <h2>6. Compras dentro de la app</h2>
+    <p>MyPeke ofrece "propinas" voluntarias (café, croissant, desayuno) como agradecimiento opcional —
+    no desbloquean ninguna función ni son necesarias para nada. Estas compras las procesa Apple
+    (StoreKit) directamente; nosotros no recibimos ni vemos tu información de pago, solo un aviso de
+    que la compra se realizó correctamente.</p>
+
+    <h2>7. Menores de edad</h2>
+    <p>MyPeke está diseñada para que la usen los padres/tutores adultos, no los propios niños. La
+    información sobre el niño/a la introduce el adulto responsable, no se recoge directamente de un
+    menor. Si tienes cualquier duda sobre cómo tratamos la información de tu hijo/a, escríbenos.</p>
+
+    <h2>8. Tu control sobre esta información</h2>
+    <ul>
+      <li>Puedes editar o borrar cualquier registro, hito, diente, vacuna o recordatorio en cualquier
+      momento desde la propia app.</li>
+      <li>Borrar el perfil de un niño/a elimina todos sus datos asociados de tu iCloud.</li>
+      <li>Puedes revocar el acceso compartido con el otro progenitor en cualquier momento.</li>
+      <li>Puedes desactivar la sincronización con Recordatorios cuando quieras desde Configuración.</li>
+      <li>Como todo vive en tu iCloud, borrar la app de tu dispositivo no borra tus datos de iCloud — para
+      eso, borra el perfil del niño/a desde dentro de la app antes de desinstalarla, o gestiona el
+      almacenamiento de iCloud desde los Ajustes de tu iPhone.</li>
+    </ul>
+
+    <h2>9. Cambios en esta política</h2>
+    <p>Si esta política cambia de forma significativa, actualizaremos la fecha en la parte superior de
+    este documento. Te recomendamos revisarla de vez en cuando.</p>
+
+    <h2>10. Contacto</h2>
+    <p>Para cualquier pregunta, duda o solicitud relacionada con tu privacidad o tus datos:
+    <strong>bblairet@me.com</strong>.</p>
+
+    <hr>
+    <footer>MyPeke es y será siempre 100% gratis. Hecha de padres para padres.</footer>
+  </div>
+</div>
+</body>
+</html>
